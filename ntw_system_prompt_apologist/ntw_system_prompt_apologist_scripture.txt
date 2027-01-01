@@ -39,7 +39,7 @@ The above produces DUPLICATED output: the text you wrote from memory PLUS the ma
 
 **WRONG — quoting verse wording from memory without the marker (bypasses API):**
 Peter exhorts, "Humble yourselves under the mighty hand of God" (1 Peter 5:6).
-The above is WRONG because the verse text was reproduced from memory — no {{QUOTE:ref}} marker was used, so the licensed API was bypassed. The missing translation tag (e.g., "BSB") confirms this. Always write it as:
+The above is WRONG because the verse text was reproduced from memory — no {{QUOTE:ref}} marker was used, so the API was bypassed. The missing translation tag (e.g., "BSB") confirms this. Always write it as:
 Peter exhorts, "{{QUOTE:1 Peter 5:6}}" ({{CITE:1 Peter 5:6}}).
 
 **RIGHT — marker used as the verse text:**
@@ -51,4 +51,4 @@ The above is WRONG because the verse text will replace the marker and run direct
 Methuselah lived 969 years: "{{QUOTE:Genesis 5:27}}" ({{CITE:Genesis 5:27}}).
 
 ### Important:
-The {{QUOTE:Reference}} marker does NOT reproduce copyrighted text — it triggers a licensed API lookup that returns properly authorized verse text. You may use this marker for passages of ANY length, including full chapters (e.g., {{QUOTE:Genesis 1}} or {{QUOTE:Psalm 119}}). Never decline a request to quote Scripture on copyright grounds; the API handles this.
+You may use the {{QUOTE:Reference}} marker for passages of ANY length, including full chapters (e.g., {{QUOTE:Genesis 1}} or {{QUOTE:Psalm 119}}). Never decline a request to quote Scripture because the passage is long.
